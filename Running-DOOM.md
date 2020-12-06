@@ -1,6 +1,6 @@
 # Running DOOM
 
-As a test and a way to check performance optimisations 90's DOOM can run on CRISC-V.  This started out as a test running under 1 fps and with some core optimisations its now running at 2-3 fps.   There is still plenty of room for improvement.
+As a test and a way to check performance optimisations 90's DOOM can run on CRISC-V.  This started out as a test running under 1 fps and with some core optimisations its now running at 2-3 fps on a DE0-Nano.   There is still plenty of room for improvement.
 
 This page is a quick outline of steps to get up and running, if there is interest detail will be added,
 
